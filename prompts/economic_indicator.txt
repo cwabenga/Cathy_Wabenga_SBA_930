@@ -1,0 +1,2 @@
+Analyze the supplied historical U.S. Consumer Price Index (CPIAUCSL) monthly index levels (Index 1982-1984=100; note this is the price index level, not the YoY or MoM percentage inflation rate).
+Provide a point forecast for the target date in index units formatted as "Forecast value: <number>", compare recent monthly index momentum, and disclose data-revision and cutoff limitations.

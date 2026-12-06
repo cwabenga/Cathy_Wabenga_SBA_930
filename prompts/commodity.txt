@@ -1,0 +1,2 @@
+Analyze the supplied historical WTI crude oil observations (USD/barrel) up to the cutoff date and provide a point forecast for the target date in USD/barrel.
+State your numeric forecast clearly as "Forecast value: <number>" and briefly summarize the recent price trend and key assumptions using only the supplied data.

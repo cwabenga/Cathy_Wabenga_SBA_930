@@ -1,0 +1,3 @@
+Analyze the supplied historical Effective Federal Funds Rate (FEDFUNDS, Percent) series up to the cutoff date.
+1. Provide a point forecast for the target monthly policy rate formatted as "Forecast value: <number>".
+2. Evaluate how this interest-rate trajectory affects equity market valuations and corporate borrowing costs, strictly separating observed series facts from macroeconomic transmission assumptions.

@@ -1,0 +1,9 @@
+Analyze the supplied historical WTI crude oil observations (USD/barrel) up to the cutoff date and provide a point forecast for the target date in USD/barrel.
+State your numeric forecast clearly as "Forecast value: <number>" and briefly summarize the recent price trend and key assumptions using only the supplied data.
+
+OPTIMIZED ANALYTICAL PROTOCOL (Controlled Enhancement):
+1. Compute the last observed value, 3-month change, and 6-month min/max range strictly from the supplied CSV.
+2. Do not extrapolate unverified external news or post-cutoff events.
+3. Return ONLY valid JSON with exact keys:
+   {"forecast_value": <float>, "units": "USD/barrel", "confidence_interval_low": <float>, "confidence_interval_high": <float>, "observed_evidence": "<string>", "assumptions_and_limitations": "<string>"}
+Ensure forecast_value is a single finite decimal number.

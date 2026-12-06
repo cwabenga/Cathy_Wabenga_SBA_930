@@ -1,0 +1,5 @@
+Act as a institutional financial risk analyst. Using only the supplied historical time-series observations, construct a structured Risk Assessment and Mitigation Register covering:
+1. Market Volatility Risk (grounded in observed historical price swings in the supplied CSV).
+2. Credit Risk (explicitly disclosing that aggregate commodity/macro prices alone cannot establish borrower or company creditworthiness without corporate financial statements).
+3. Liquidity Risk (explicitly disclosing missing balance-sheet cash and order-book depth data).
+For each risk, specify: Observed Evidence, Exposure, Likelihood, Impact, Proposed Mitigation Controls, Missing Inputs, and Human Escalation Thresholds.

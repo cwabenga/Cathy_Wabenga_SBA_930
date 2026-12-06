@@ -1,0 +1,1 @@
+Using the supplied fictional index history, describe the trend in one sentence. Do not invent additional observations. This is a connectivity and data-flow exercise, not a completed financial forecast.
